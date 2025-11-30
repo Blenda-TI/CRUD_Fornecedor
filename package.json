@@ -1,0 +1,32 @@
+{
+  "name": "crud_fornecedor",
+  "version": "1.0.0",
+  "description": "Projeto CRUD de Fornecedor",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Blenda-TI/CRUD_Fornecedor.git"
+  },
+  "keywords": [
+    "crud",
+    "usuarios",
+    "nodejs",
+    "express"
+  ],
+  "author": "Blenda",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Blenda-TI/CRUD_Fornecedor/issues"
+  },
+  "homepage": "https://github.com/Blenda-TI/CRUD_Fornecedor#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11",
+    "sqlite3": "^5.1.7"
+  }
+}
